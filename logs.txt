@@ -1,0 +1,424 @@
+Streaming transaction logs. Confirmed commitment
+Transaction executed in slot 1771:
+  Signature: 3fHoYvnqxQVwQBUzYL9VuYNZG6Mr38gaEG5pENGm8MAuBFDbC6iDThQCDqQGu1KzkoGBbtXSLWuXHFKsVVRrvzHG
+  Status: Ok
+  Log Messages:
+    Program 11111111111111111111111111111111 invoke [1]
+    Program 11111111111111111111111111111111 success
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4u5UoiERg4GVSYYpj1KZx7DkTMbffwEX8ki6GJvZX49Q91jskbMWBMbmqNCTsXBeVEiCmXQde1MujvF1kDQc5Zpz
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4Xh9cmjHCwKnf2iS5dMWbbzX3gKF5BypmGXmtcdyBtqbb9qLx3QVizGn243gdpCQ7VEJqSdX4UZbQ47MXCt9wSkp
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 5HPBd1uEiHvyNbHwgY1aGPQ3e7SwpMvpirV8LdRJsHsKSW7ntWfFF7Sm5LjiYm8AMoN6ULx8uyMYv9VsixAzhyLn
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 3KifkuXR5ay1gujQBhS7EiiYhK63Xwdu8stELMe99vZKdBLRoHPmiVtPPAMxwtfU28RBLnJE1ZwEgHfH33S2Wij5
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 45qNNjVciUxdW6KtarboVBW7Gn9xcgefxrH4GQNLuUYZaKUwrDzb9dinwrEo8i3uraaPhUajpakNLNyPJo3m3cSg
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 2BJEjSeWujHAj8hShHJjhFyT9eMyVuZeBhPdnvrb2hKN6vXcRWjEmbkhqz9vVWXhxt6K2knkcVKXmHcQvNNjCUcH
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 2taxYEWcW5YdQnjWZcjJb5ygkkfRMtpC5jE8cCn6FLzmSH1mtUGruXeJfKzPArrUodREHyibfZJuuzEYsZUX5Mpz
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4zeX7kvpoE6us1wtN9wJD4icLaUnXCmJNURnaY37sQpbmhkwJnAGfYH8v92P9pa9hBz64MutP7PiGupmgQsZuRTY
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4eCDbXGTQm73vWePHZVmBcgpgdm6CYgoZoirUUtaE2yCJgsPgSc7o9SeMj6U2f7VVey3SEeQ1iGbeZcKBNbWZRFi
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 677LphhrQsZr3kYXUkyLkbrK2VGsdKXQJ738gMbo64vFXXv28aqzkSLNzKfyu6215UndoM5851T9ZMh3rs37dvi7
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 5rFMhMYLJ4F4Ej81Uownygo9x8zCekiWBFkL5h5q8cX8qxfCAKeNZvBf92u3rf9BhwHmX8yNxTATsoMJMvLbg1ay
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4M7JKshk97cwg6kzFm9x79647jtCtUjb5MNeeghwnNHNFWYQviR5EovPhVdAjmGFuF7yKagzxhYUPBqsWSYNqjn2
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 45HnbkRZUBv77TZLCBX2N6GcA21nZCCxQGjK8muW5xL9es8azGQnSg49y4HSLjfQCGc4jjhCtHuwZXQwgwsKVpS8
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4Pn5yfVbZAip9xSy1P6g7vUstSiEYzHzaqwU5Ay36EhdjTsw1b2KYqJxFmd1sK92YHf4JLDGEkau6DF2byvf7H2T
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 3prRENxiwpSJaHFV5oj7RRrtbSih6BC5SaWFytA66caUZnkbqEKEH2kzAE9koHvV4cMq7TmnpFrduXYFhEY78iEs
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: iDbw18PmeP2SWCTjAszuiPjnJhNZanjDgoGGpEvs9SY54cs2QjQNe9sBQZrYDAhfJ4npPkC9zSmJ6pZRVTH7MP6
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: oxHLuR8fX5T2qF22obvd3qiER6tiFPLwtxhHgSTmfUpiP7cfBboSQSxi8B2WavqxXvp8zWdasch8BHSr7v6YEki
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4b6aaDufqLaiZAUrGNEPnhZU2rvvTmP6MkUTgLwAuM5yQw395wgdAqyYPARWirpBDDEQzxV41epQDZo9PBqFsnsh
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4tw7ijcmWuSuYBTq3nW63NFexXsPQXwdzarzFLdXJovQZTtTebxXqmxhLPw5CgEcn6Ke3VLVhBdaxTaJziwAfYan
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4Bv3Ab5S6Zi5RtGupoB5ocYKGZVCePYhar7jYXcy9NYUKajpfzpL35cnpFyQttj28Nd5owZtQhhQqGm8Ts3TVptb
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4eQRAQ9kwrG99jvrTUxJEQzD2UZib4PWWDQSPn15xPc25tvQpQpQ6a72pGTnNK4KwUhMU2riqNzTh7g3Dg5VBhNR
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 2xLgXwmzDvB4deTt27drrxgipH8URQXSg3pto6S4gRAFkWw3uhbRZaJjuM7Aq7YMM4UbECkbS176GnA2x6ZU2JPE
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 3hdk7U77CRKEWJe7sF4hKsBZdfUu5DTdRng4FhTAktEyF1H7iHcbRuDXeTFQUW5XNPZ6v5yfMu2Cmzs23iNBamfP
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: dQ6juGPYBBWJ25qzoBswCH73TMEVFmfAiKNW7qAPEpTH1RWM94sjbELSQNJcMdsrnzgthBSesizcHGvcUpYuSHr
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 3R26bpKfNb8Qyruv1kbLLcJgT7GB6apYxHgvJad2y3ue8fFoUBhMjvWdpR3Wn4cidKJyZW54a7MRiCbxMX5Wb24N
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4K8M9diLq555oG5Ghv9P6YbkW5ZvVKrNx5kAs7Xd6Q8JhHRXDtMbuKd1VeSHA1hJXYbYuuueSVaCKXWstDjVqHbP
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 5iC6x2GjhfoSSdUv1bVcftuHwFDJHWRuVArdRnZb7EJFknBafFuMGvmzQzL9tLR6xvZ8X9Bm1thifEms6qxUnwNL
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 5eQzSZBc3VtsUkoYSMfqHgjgayPzHZawEi4CK5LMbNJ1h4jFDJUmb2p561k73agPKpYAaXv8rmVvg4Vb2ZCDYiQJ
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 5cgqZep9Kk3SWsCW1C6kTP4n1oyvThxMsChMuDdfYeDhsWJSKMYmWmK4KHq5ww3NfZFBZP3LCFt4fcMvtXMUbX6t
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: Q9FRtFJhYb7CaAh4Te3jUXDAhspqVhfQK7vuVPfHbmcdT1zL2pcoAskqSmBzk193RLnHZrdrCMyCBmcKKMThFrP
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 61rtJn452M5SWW9i5uXbr7ocQ3ZCLN3DirWrbogfdkwz1ph9hqc2hSxqMBxxY9xa6my6tsPURevwUHhNVSBNYSkS
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 2ddknvsUCvbyjALhf8PvyvhDBjDxYXVYDTk1xr7oMwTSmuXAfeWEW6ZidFpQhWAoSjnQyZraC9BHEv6dnu9zAzer
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4TiryR6Foxemerk6VbnFsc61G3Cn5cZiQTy1uDvPW6MzRns19jhGpxMvFMhNHLBRrA5kk6ahR89FHaDHUF9eLzMu
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 2R6d17YaouacH13VEVesYbjXfWDLWAeBxRscUC1u5KJZCyLM3WmExTfsdUdumiaATmeE8ubpmWisnqfr1jEKdZvg
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 4D9EhSevW8fUUpoyysY4dEhHTLcxUpFNy1YVG2x16zPTE6CD3q1CzTpfoeeKEZ8rgKnH8NZ91ETrrFLuWV2aR8K9
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 3heexA2EtoKhFcmxV23ux4qUyDwbbia21Gn2GEUwMG76UTMCYPBHh3spKZtSVhMbRmr6BeSZGMhwpACCBEBhdcRJ
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1773:
+  Signature: 5kCy5ARoJ7qzPAJJ6NNvPvC9EpzG8db65Xfxi2HNY75gcgP8f7Ty2DHkeQAnGgbxAapdiy5Hpvqph7icSWEd5Kk6
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1774:
+  Signature: 5NPbaa8oamw1mdVq1diovMr5DzQCadVNBuFP1Exy4VvmmokdwXxaWdQrG2QAofagPVgfoZEe1pL1Gm6uk8KixNZp
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1774:
+  Signature: 4TDuhZsMM9dGuTQyzY2BFVaR9YvGCd3ZV3JTT2s9Q1qn88UQqZyNMXuh18pDc9qjRjTcnZKFeUq8MzLoLbTqQzUG
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1774:
+  Signature: 3JqnLWTNjZvmGSZQKn7XA3zAv5F6Kow1fp1wHxzRb5QGFhHntitqJ9xP3aaQfq6ni1xadVvH2JY2eXLjLwDqo1dj
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Transaction executed in slot 1774:
+  Signature: 41449Bby3nhdhaV2Yrw1Z25F3K8v4ET3LVLvzjbbaTqaWpkXEf2poRWukzHgXNjyfDUAADSQvDcJUUiHTJ39s4Sc
+  Status: Ok
+  Log Messages:
+    Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+    Program BPFLoaderUpgradeab1e11111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+    Program ComputeBudget111111111111111111111111111111 invoke [1]
+    Program ComputeBudget111111111111111111111111111111 success
+Disconnected: receiving on an empty and disconnected channel
